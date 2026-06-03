@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Preview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="toolbar">
+        <span class="title">📝 Markdown Preview</span>
+        <div class="toolbar-btns">
+            <button onclick="insertMd('**','**')">B</button>
+            <button onclick="insertMd('*','*')"><i>I</i></button>
+            <button onclick="insertMd('\`','\`')">Code</button>
+            <button onclick="insertMd('\n```\n','\n```\n')">Block</button>
+            <button onclick="insertMd('[','](url)')">Link</button>
+            <button onclick="insertMd('\n> ','')">Quote</button>
+            <button onclick="insertMd('\n- ','')">List</button>
+            <button onclick="insertMd('\n# ','')">H1</button>
+            <button class="action" id="copyHtml">Copy HTML</button>
+            <button class="action" id="downloadBtn">Download .md</button>
+        </div>
+    </div>
+    <div class="editor-container">
+        <div class="pane">
+            <div class="pane-header">Editor</div>
+            <textarea id="editor"># Hello World\n\nWrite your **markdown** here.\n\n- Item 1\n- Item 2\n\n> A blockquote\n\n\`inline code\` and more.</textarea>
+        </div>
+        <div class="pane">
+            <div class="pane-header">Preview</div>
+            <div id="preview" class="preview"></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
